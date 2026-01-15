@@ -13,6 +13,8 @@ class GenerateLocalesSample extends Sample {
 // DO NOT EDIT. This is code generated via package:get_cli5/get_cli5.dart
 
 // ignore_for_file: lines_longer_than_80_chars
+// ignore_for_file: constant_identifier_names
+// ignore_for_file: unused_field
 // ignore: avoid_classes_with_only_static_members
 class AppTranslation {
 
